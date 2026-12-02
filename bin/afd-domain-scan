@@ -173,7 +173,7 @@ do
 
     print "INFO" "Domain name: '$DOMAIN_NAME'  |  State: '$STATE'"
 
-    if [ "$STATE" == "Pending" ] || [ "$STATE" == "PendingRevalidation" ];
+    if [ "$STATE" == "Pending" ] || [ "$STATE" == "PendingRevalidation" ] || [ "$STATE" == "InternalError" ];
     then
       ACTION_TAKEN_FLAG=true
 
