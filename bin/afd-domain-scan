@@ -224,7 +224,7 @@ do
           RECORD_SET_NAME=${RECORD_SET_NAME_TMP/%./}
 
           print "DEBUG" "DNS Zone Record Set Name: '$RECORD_SET_NAME'"
-
+          # Test
           # Get the existing record to determine if we need to do anything
           RECORD_SET_CURRENT_DNS_TOKEN=$(az network dns record-set txt show \
             --zone-name "$DOMAIN_DNS_ZONE_NAME" \
